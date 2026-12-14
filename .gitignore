@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local configuration and editor files
+.env
+.idea/
+.vscode/*
+!.vscode/tasks.json
+
+# Generated outputs and logs
+outputs/results.csv
+outputs/results.json
+outputs/batch*/
+outputs/signs*/
+outputs/reports/*
+!outputs/reports/.gitkeep
+outputs/visualizations/*
+!outputs/visualizations/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Web application
+frontend/node_modules/
+frontend/.env.local
+
+# Company documents, photos, and videos never belong in the repository.
+*.pdf
+/*.jpg
+/*.jpeg
+/*.png
+*.zip
+*.mp4
+!docs/demo.mp4
+offline_models/
+
+# Local data and model weights are not source artifacts.
+data/uploads/
+data/corrections/
+data/sign_classes.json
+data/input/*
+!data/input/.gitkeep
+data/ground_truth/*
+!data/ground_truth/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/rejected/*
+!data/rejected/.gitkeep
+models/*
+!models/.gitkeep
