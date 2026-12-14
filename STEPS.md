@@ -11,11 +11,11 @@ Demo video: [docs/demo.mp4](docs/demo.mp4) (banavtya sample images var)
    python3 --version
    ```
 
-3. Repo download kar ani VS Code madhe ughad. `<REPO-URL>` chya jagi GitHub cha link tak:
+3. Repo download kar ani VS Code madhe ughad. Kuldip8975 cha GitHub login lagel:
 
    ```bash
    cd ~
-   git clone <REPO-URL> RoadSign-OCR
+   git clone https://github.com/Kuldip8975/ocr_signs.git RoadSign-OCR
    code RoadSign-OCR
    ```
 
